@@ -1,0 +1,1844 @@
+[
+  {
+    "id": 101,
+    "originalid": 1,
+    "name": "Samsung Galaxy A57",
+    "category": "phone",
+    "brand": "Samsung",
+    "model": "A57",
+    "attributes": {
+      "port_type": "usb_c",
+      "os": "Android",
+      "storage": "128GB",
+      "color": "Black"
+    },
+    "tags": ["phone", "android", "samsung", "A57"],
+    "image_url": "https://example.com/images/samsung-galaxy-a57-black-front.jpg",
+    "description": "Samsung Galaxy A57 Android smartphone with 6.5-inch display, 128GB storage, and USB-C charging.",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 102,
+    "name": "Samsung Galaxy S24",
+    "category": "phone",
+    "brand": "Samsung",
+    "model": "S24",
+    "attributes": {
+      "port_type": "usb_c",
+      "os": "Android",
+      "storage": "256GB",
+      "color": "Graphite"
+    },
+    "tags": ["phone", "android", "samsung", "S24", "flagship"],
+    "image_url": "https://example.com/images/samsung-galaxy-s24-graphite-front.jpg",
+    "description": "Samsung Galaxy S24 flagship Android phone with 6.2-inch AMOLED display and 256GB storage.",
+    "originalid": 2,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 103,
+    "name": "Apple iPhone 15",
+    "category": "phone",
+    "brand": "Apple",
+    "model": "iPhone 15",
+    "attributes": {
+      "port_type": "usb_c",
+      "os": "iOS",
+      "storage": "128GB",
+      "color": "Blue"
+    },
+    "tags": ["phone", "ios", "apple", "iphone", "iphone_15"],
+    "image_url": "https://example.com/images/apple-iphone-15-blue-front.jpg",
+    "description": "Apple iPhone 15 with 6.1-inch display, USB-C port, and 128GB storage in blue.",
+    "originalid": 3,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 104,
+    "name": "Apple iPhone 14",
+    "category": "phone",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "attributes": {
+      "port_type": "lightning",
+      "os": "iOS",
+      "storage": "128GB",
+      "color": "Midnight"
+    },
+    "tags": ["phone", "ios", "apple", "iphone", "iphone_14"],
+    "image_url": "https://example.com/images/apple-iphone-14-midnight-front.jpg",
+    "description": "Apple iPhone 14 with 6.1-inch display, Lightning connector, and 128GB storage.",
+    "originalid": 4,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 105,
+    "name": "Google Pixel 9",
+    "category": "phone",
+    "brand": "Google",
+    "model": "Pixel 9",
+    "attributes": {
+      "port_type": "usb_c",
+      "os": "Android",
+      "storage": "256GB",
+      "color": "Obsidian"
+    },
+    "tags": ["phone", "android", "google", "pixel", "pixel_9"],
+    "image_url": "https://example.com/images/google-pixel-9-obsidian-front.jpg",
+    "description": "Google Pixel 9 Android smartphone with 6.3-inch OLED display and 256GB storage.",
+    "originalid": 5,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 106,
+    "name": "OnePlus 12R",
+    "category": "phone",
+    "brand": "OnePlus",
+    "model": "12R",
+    "attributes": {
+      "port_type": "usb_c",
+      "os": "Android",
+      "storage": "256GB",
+      "color": "Iron Gray"
+    },
+    "tags": ["phone", "android", "oneplus", "12R"],
+    "image_url": "https://example.com/images/oneplus-12r-iron-gray-front.jpg",
+    "description": "OnePlus 12R performance Android phone with 256GB storage and fast charging.",
+    "originalid": 6,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 107,
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "category": "phone",
+    "brand": "Xiaomi",
+    "model": "Redmi Note 13 Pro",
+    "attributes": {
+      "port_type": "usb_c",
+      "os": "Android",
+      "storage": "256GB",
+      "color": "Blue"
+    },
+    "tags": ["phone", "android", "xiaomi", "redmi_note_13_pro"],
+    "image_url": "https://example.com/images/xiaomi-redmi-note-13-pro-blue-front.jpg",
+    "description": "Xiaomi Redmi Note 13 Pro with 6.67-inch display and 256GB storage.",
+    "originalid": 7,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 108,
+    "name": "Motorola Moto G Power",
+    "category": "phone",
+    "brand": "Motorola",
+    "model": "Moto G Power",
+    "attributes": {
+      "port_type": "usb_c",
+      "os": "Android",
+      "storage": "128GB",
+      "color": "Silver"
+    },
+    "tags": ["phone", "android", "motorola", "moto_g_power"],
+    "image_url": "https://example.com/images/motorola-moto-g-power-silver-front.jpg",
+    "description": "Motorola Moto G Power Android phone with long battery life and 128GB storage.",
+    "originalid": 8,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 201,
+    "name": "Samsung A57 Shockproof Pouch",
+    "category": "phone_case",
+    "brand": "Samsung",
+    "model": "A57",
+    "attributes": {
+      "compatible_model": "A57",
+      "compatible_brand": "Samsung",
+      "material": "TPU",
+      "type": "pouch"
+    },
+    "tags": ["case", "pouch", "A57", "samsung", "shockproof"],
+    "image_url": "https://example.com/images/samsung-a57-shockproof-pouch-black.jpg",
+    "description": "Shockproof TPU pouch designed for Samsung Galaxy A57, offering drop and scratch protection.",
+    "originalid": 9,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 202,
+    "name": "Samsung A57 Tempered Glass",
+    "category": "screen_guard",
+    "brand": "Samsung",
+    "model": "A57",
+    "attributes": {
+      "compatible_model": "A57",
+      "compatible_brand": "Samsung",
+      "type": "tempered_glass",
+      "hardness": "9H"
+    },
+    "tags": ["tempered_glass", "A57", "samsung", "screen_protector"],
+    "image_url": "https://example.com/images/samsung-a57-tempered-glass.jpg",
+    "description": "9H hardness tempered glass screen protector for Samsung Galaxy A57.",
+    "originalid": 10,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 203,
+    "name": "Samsung 25W USB-C Charger",
+    "category": "charger",
+    "brand": "Samsung",
+    "model": null,
+    "attributes": {
+      "port_type": "usb_c",
+      "compatible_brand": "Samsung",
+      "wattage": "25W"
+    },
+    "tags": ["charger", "usb_c", "samsung", "25w"],
+    "image_url": "https://example.com/images/samsung-25w-usbc-charger.jpg",
+    "description": "Official Samsung 25W USB-C fast charger compatible with Samsung Galaxy phones that support USB-C.",
+    "originalid": 11,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 204,
+    "name": "Samsung A57 Silicone Back Cover",
+    "category": "phone_case",
+    "brand": "Samsung",
+    "model": "A57",
+    "attributes": {
+      "compatible_model": "A57",
+      "compatible_brand": "Samsung",
+      "material": "silicone",
+      "finish": "matte"
+    },
+    "tags": ["case", "back_cover", "A57", "samsung", "silicone"],
+    "image_url": "https://example.com/images/samsung-a57-silicone-case-black.jpg",
+    "description": "Slim matte silicone back cover for Samsung Galaxy A57 with precise cut-outs.",
+    "originalid": 12,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 205,
+    "name": "Samsung A57 Camera Lens Protector",
+    "category": "camera_protector",
+    "brand": "Samsung",
+    "model": "A57",
+    "attributes": {
+      "compatible_model": "A57",
+      "compatible_brand": "Samsung",
+      "material": "tempered_glass"
+    },
+    "tags": ["camera_protector", "A57", "samsung"],
+    "image_url": "https://example.com/images/samsung-a57-camera-lens-protector.jpg",
+    "description": "Tempered glass camera lens protector for Samsung Galaxy A57 to prevent scratches and cracks.",
+    "originalid": 13,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 206,
+    "name": "Samsung A57 USB-C Cable 1m",
+    "category": "cable",
+    "brand": "Samsung",
+    "model": "EP-DN975",
+    "attributes": {
+      "port_type": "usb_c",
+      "length": "1m",
+      "compatible_brand": "Samsung"
+    },
+    "tags": ["cable", "usb_c", "A57", "samsung"],
+    "image_url": "https://example.com/images/samsung-usbc-cable-1m.jpg",
+    "description": "1-meter USB-C to USB-C cable suitable for charging and data transfer for Samsung Galaxy A57 and other USB-C devices.",
+    "originalid": 14,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 207,
+    "name": "Samsung Wireless Charger Pad",
+    "category": "wireless_charger",
+    "brand": "Samsung",
+    "model": "EP-P1100",
+    "attributes": {
+      "wireless_standard": "Qi",
+      "wattage": "15W",
+      "compatible_brand": "Samsung"
+    },
+    "tags": ["wireless_charger", "samsung", "Qi"],
+    "image_url": "https://example.com/images/samsung-wireless-charger-pad.jpg",
+    "description": "Samsung Qi wireless charging pad with up to 15W fast charging for compatible Galaxy phones and accessories.",
+    "originalid": 15,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 208,
+    "name": "Galaxy Buds FE",
+    "category": "earbuds",
+    "brand": "Samsung",
+    "model": "Buds FE",
+    "attributes": {
+      "wireless": true,
+      "noise_cancelling": true,
+      "compatible_brand": "Samsung"
+    },
+    "tags": ["earbuds", "wireless", "samsung", "galaxy_buds"],
+    "image_url": "https://example.com/images/samsung-galaxy-buds-fe-white.jpg",
+    "description": "Samsung Galaxy Buds FE true wireless earbuds with active noise cancellation and long battery life.",
+    "originalid": 16,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 209,
+    "name": "Samsung Galaxy S24 Silicone Case",
+    "category": "phone_case",
+    "brand": "Samsung",
+    "model": "S24",
+    "attributes": {
+      "compatible_model": "S24",
+      "compatible_brand": "Samsung",
+      "material": "silicone"
+    },
+    "tags": ["case", "samsung", "S24", "silicone"],
+    "image_url": "https://example.com/images/samsung-s24-silicone-case-black.jpg",
+    "description": "Official silicone case for Samsung Galaxy S24 offering a soft-touch finish and grip.",
+    "originalid": 17,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 210,
+    "name": "Samsung Galaxy S24 Rugged Case",
+    "category": "phone_case",
+    "brand": "Samsung",
+    "model": "S24",
+    "attributes": {
+      "compatible_model": "S24",
+      "compatible_brand": "Samsung",
+      "material": "polycarbonate"
+    },
+    "tags": ["case", "samsung", "S24", "rugged"],
+    "image_url": "https://example.com/images/samsung-s24-rugged-case.jpg",
+    "description": "Rugged protective case for Samsung Galaxy S24 with reinforced corners and raised edges.",
+    "originalid": 18,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 211,
+    "name": "Samsung Galaxy S24 Tempered Glass",
+    "category": "screen_guard",
+    "brand": "Samsung",
+    "model": "S24",
+    "attributes": {
+      "compatible_model": "S24",
+      "compatible_brand": "Samsung",
+      "type": "tempered_glass",
+      "hardness": "9H"
+    },
+    "tags": ["screen_protector", "tempered_glass", "S24"],
+    "image_url": "https://example.com/images/samsung-s24-tempered-glass.jpg",
+    "description": "Edge-to-edge 9H tempered glass screen protector for Samsung Galaxy S24.",
+    "originalid": 19,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 212,
+    "name": "Samsung 45W USB-C Super Fast Charger",
+    "category": "charger",
+    "brand": "Samsung",
+    "model": null,
+    "attributes": {
+      "port_type": "usb_c",
+      "wattage": "45W",
+      "compatible_brand": "Samsung"
+    },
+    "tags": ["charger", "usb_c", "45w", "samsung"],
+    "image_url": "https://example.com/images/samsung-45w-usbc-charger.jpg",
+    "description": "45W USB-C Super Fast Charger from Samsung for high-speed charging of compatible Galaxy phones including S24.",
+    "originalid": 20,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 213,
+    "name": "Samsung S24 Car Mount Holder",
+    "category": "car_mount",
+    "brand": "Samsung",
+    "model": "S24",
+    "attributes": {
+      "compatible_model": "S24",
+      "mount_type": "air_vent"
+    },
+    "tags": ["car_mount", "S24", "samsung", "accessories"],
+    "image_url": "https://example.com/images/samsung-s24-car-mount.jpg",
+    "description": "Adjustable air vent car mount compatible with Samsung Galaxy S24 and similar-sized smartphones.",
+    "originalid": 21,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 214,
+    "name": "Apple iPhone 15 Silicone MagSafe Case",
+    "category": "phone_case",
+    "brand": "Apple",
+    "model": "iPhone 15",
+    "attributes": {
+      "compatible_model": "iPhone 15",
+      "compatible_brand": "Apple",
+      "material": "silicone",
+      "magsafe": true
+    },
+    "tags": ["case", "iphone_15", "apple", "magsafe"],
+    "image_url": "https://example.com/images/iphone-15-silicone-magsafe-case-blue.jpg",
+    "description": "Official Apple silicone case with MagSafe for iPhone 15, offering a soft-touch finish and magnetic accessories support.",
+    "originalid": 22,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 215,
+    "name": "Apple iPhone 15 Clear Case",
+    "category": "phone_case",
+    "brand": "Apple",
+    "model": "iPhone 15",
+    "attributes": {
+      "compatible_model": "iPhone 15",
+      "compatible_brand": "Apple",
+      "material": "polycarbonate"
+    },
+    "tags": ["case", "iphone_15", "apple", "clear_case"],
+    "image_url": "https://example.com/images/iphone-15-clear-case.jpg",
+    "description": "Transparent clear case for iPhone 15, showcasing the phone's color while providing protection.",
+    "originalid": 23,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 216,
+    "name": "Apple iPhone 15 Tempered Glass",
+    "category": "screen_guard",
+    "brand": "Apple",
+    "model": "iPhone 15",
+    "attributes": {
+      "compatible_model": "iPhone 15",
+      "compatible_brand": "Apple",
+      "type": "tempered_glass",
+      "hardness": "9H"
+    },
+    "tags": ["screen_protector", "iphone_15", "apple"],
+    "image_url": "https://example.com/images/iphone-15-tempered-glass.jpg",
+    "description": "Edge-to-edge tempered glass screen protector designed for Apple iPhone 15.",
+    "originalid": 24,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 217,
+    "name": "iPhone 15 Camera Lens Protector",
+    "category": "camera_protector",
+    "brand": "Apple",
+    "model": "iPhone 15",
+    "attributes": {
+      "compatible_model": "iPhone 15",
+      "compatible_brand": "Apple",
+      "material": "tempered_glass"
+    },
+    "tags": ["camera_protector", "iphone_15", "apple"],
+    "image_url": "https://example.com/images/iphone-15-camera-lens-protector.jpg",
+    "description": "Tempered glass camera lens protector for iPhone 15 to guard against scratches and dust.",
+    "originalid": 25,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 218,
+    "name": "Apple 20W USB-C Power Adapter",
+    "category": "charger",
+    "brand": "Apple",
+    "model": "A2305",
+    "attributes": {
+      "port_type": "usb_c",
+      "wattage": "20W",
+      "compatible_brand": "Apple"
+    },
+    "tags": ["charger", "apple", "20w", "usb_c"],
+    "image_url": "https://example.com/images/apple-20w-usbc-power-adapter.jpg",
+    "description": "Official Apple 20W USB-C power adapter suitable for fast charging iPhone 15 and other Apple devices.",
+    "originalid": 26,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 219,
+    "name": "Apple MagSafe Charger",
+    "category": "wireless_charger",
+    "brand": "Apple",
+    "model": "MagSafe Charger",
+    "attributes": {
+      "wireless_standard": "MagSafe",
+      "compatible_brand": "Apple"
+    },
+    "tags": ["wireless_charger", "magsafe", "apple"],
+    "image_url": "https://example.com/images/apple-magsafe-charger.jpg",
+    "description": "Apple MagSafe Charger for iPhone 12 and later, providing efficient wireless charging with magnetic alignment.",
+    "originalid": 27,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 220,
+    "name": "USB-C to USB-C Cable 2m for iPhone 15",
+    "category": "cable",
+    "brand": "Apple",
+    "model": null,
+    "attributes": {
+      "port_type": "usb_c",
+      "length": "2m",
+      "compatible_brand": "Apple"
+    },
+    "tags": ["cable", "usb_c", "iphone_15", "apple"],
+    "image_url": "https://example.com/images/apple-usbc-to-usbc-cable-2m.jpg",
+    "description": "2-meter USB-C to USB-C cable for charging and syncing iPhone 15 and other USB-C Apple devices.",
+    "originalid": 28,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 221,
+    "name": "Apple iPhone 14 Silicone Case",
+    "category": "phone_case",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "attributes": {
+      "compatible_model": "iPhone 14",
+      "compatible_brand": "Apple",
+      "material": "silicone"
+    },
+    "tags": ["case", "iphone_14", "apple", "silicone"],
+    "image_url": "https://example.com/images/iphone-14-silicone-case-midnight.jpg",
+    "description": "Soft silicone case for Apple iPhone 14 offering everyday protection and grip.",
+    "originalid": 29,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 222,
+    "name": "Apple iPhone 14 Leather Case",
+    "category": "phone_case",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "attributes": {
+      "compatible_model": "iPhone 14",
+      "compatible_brand": "Apple",
+      "material": "leather"
+    },
+    "tags": ["case", "iphone_14", "apple", "leather"],
+    "image_url": "https://example.com/images/iphone-14-leather-case-brown.jpg",
+    "description": "Premium leather back case for iPhone 14 that develops a natural patina over time.",
+    "originalid": 30,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 223,
+    "name": "Apple iPhone 14 Tempered Glass",
+    "category": "screen_guard",
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "attributes": {
+      "compatible_model": "iPhone 14",
+      "compatible_brand": "Apple",
+      "type": "tempered_glass"
+    },
+    "tags": ["screen_protector", "iphone_14", "apple"],
+    "image_url": "https://example.com/images/iphone-14-tempered-glass.jpg",
+    "description": "Tempered glass screen protector designed to fit Apple iPhone 14.",
+    "originalid": 31,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 224,
+    "name": "Apple Lightning to USB-C Cable 1m",
+    "category": "cable",
+    "brand": "Apple",
+    "model": null,
+    "attributes": {
+      "port_type": "lightning",
+      "length": "1m",
+      "compatible_brand": "Apple"
+    },
+    "tags": ["cable", "lightning", "iphone_14", "apple"],
+    "image_url": "https://example.com/images/apple-lightning-to-usbc-cable-1m.jpg",
+    "description": "1-meter Lightning to USB-C cable for charging and syncing iPhone 14 and other Lightning devices.",
+    "originalid": 32,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 225,
+    "name": "Apple EarPods with Lightning Connector",
+    "category": "earphones",
+    "brand": "Apple",
+    "model": "EarPods",
+    "attributes": {
+      "connector": "lightning",
+      "compatible_brand": "Apple"
+    },
+    "tags": ["earphones", "wired", "apple", "lightning"],
+    "image_url": "https://example.com/images/apple-earpods-lightning.jpg",
+    "description": "Wired EarPods with Lightning connector compatible with iPhone models including iPhone 14.",
+    "originalid": 33,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 226,
+    "name": "MagSafe Battery Pack",
+    "category": "power_bank",
+    "brand": "Apple",
+    "model": "MagSafe Battery Pack",
+    "attributes": {
+      "wireless_standard": "MagSafe",
+      "capacity": "1460mAh",
+      "compatible_brand": "Apple"
+    },
+    "tags": ["power_bank", "magsafe", "apple"],
+    "image_url": "https://example.com/images/apple-magsafe-battery-pack.jpg",
+    "description": "Compact MagSafe Battery Pack that magnetically attaches to iPhone 12 and later for on-the-go charging.",
+    "originalid": 34,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 227,
+    "name": "Google Pixel 9 Fabric Case",
+    "category": "phone_case",
+    "brand": "Google",
+    "model": "Pixel 9",
+    "attributes": {
+      "compatible_model": "Pixel 9",
+      "compatible_brand": "Google",
+      "material": "fabric"
+    },
+    "tags": ["case", "pixel_9", "google", "fabric"],
+    "image_url": "https://example.com/images/google-pixel-9-fabric-case.jpg",
+    "description": "Fabric case for Google Pixel 9 offering a soft exterior and reliable protection.",
+    "originalid": 35,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 228,
+    "name": "Google Pixel 9 Rugged Case",
+    "category": "phone_case",
+    "brand": "Google",
+    "model": "Pixel 9",
+    "attributes": {
+      "compatible_model": "Pixel 9",
+      "compatible_brand": "Google",
+      "material": "polycarbonate"
+    },
+    "tags": ["case", "pixel_9", "google", "rugged"],
+    "image_url": "https://example.com/images/google-pixel-9-rugged-case.jpg",
+    "description": "Heavy-duty rugged case for Google Pixel 9 designed for impact resistance.",
+    "originalid": 36,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 229,
+    "name": "Google Pixel 9 Tempered Glass",
+    "category": "screen_guard",
+    "brand": "Google",
+    "model": "Pixel 9",
+    "attributes": {
+      "compatible_model": "Pixel 9",
+      "compatible_brand": "Google",
+      "type": "tempered_glass"
+    },
+    "tags": ["screen_protector", "pixel_9", "google"],
+    "image_url": "https://example.com/images/google-pixel-9-tempered-glass.jpg",
+    "description": "Tempered glass screen protector tailored for Google Pixel 9.",
+    "originalid": 37,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 230,
+    "name": "Google 30W USB-C Charger",
+    "category": "charger",
+    "brand": "Google",
+    "model": null,
+    "attributes": {
+      "port_type": "usb_c",
+      "wattage": "30W",
+      "compatible_brand": "Google"
+    },
+    "tags": ["charger", "usb_c", "google", "30w"],
+    "image_url": "https://example.com/images/google-30w-usbc-charger.jpg",
+    "description": "Google 30W USB-C power adapter for fast charging Pixel phones and other USB-C devices.",
+    "originalid": 38,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 231,
+    "name": "Google Pixel Stand Wireless Charger",
+    "category": "wireless_charger",
+    "brand": "Google",
+    "model": "Pixel Stand",
+    "attributes": {
+      "wireless_standard": "Qi",
+      "compatible_brand": "Google"
+    },
+    "tags": ["wireless_charger", "google", "pixel_stand"],
+    "image_url": "https://example.com/images/google-pixel-stand-wireless-charger.jpg",
+    "description": "Pixel Stand wireless charger for Google Pixel phones with upright stand design.",
+    "originalid": 39,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 232,
+    "name": "USB-C Wired Earbuds for Pixel",
+    "category": "earphones",
+    "brand": "Google",
+    "model": null,
+    "attributes": {
+      "connector": "usb_c",
+      "compatible_brand": "Google"
+    },
+    "tags": ["earphones", "wired", "usb_c", "pixel"],
+    "image_url": "https://example.com/images/usb-c-wired-earbuds-black.jpg",
+    "description": "USB-C wired earbuds compatible with Google Pixel 9 and other USB-C phones.",
+    "originalid": 40,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 233,
+    "name": "OnePlus 12R Sandstone Case",
+    "category": "phone_case",
+    "brand": "OnePlus",
+    "model": "12R",
+    "attributes": {
+      "compatible_model": "12R",
+      "compatible_brand": "OnePlus",
+      "material": "sandstone"
+    },
+    "tags": ["case", "oneplus", "12R", "sandstone"],
+    "image_url": "https://example.com/images/oneplus-12r-sandstone-case.jpg",
+    "description": "Signature sandstone finish case for OnePlus 12R providing a grippy texture.",
+    "originalid": 41,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 234,
+    "name": "OnePlus 12R Transparent Case",
+    "category": "phone_case",
+    "brand": "OnePlus",
+    "model": "12R",
+    "attributes": {
+      "compatible_model": "12R",
+      "compatible_brand": "OnePlus",
+      "material": "TPU"
+    },
+    "tags": ["case", "oneplus", "12R", "transparent"],
+    "image_url": "https://example.com/images/oneplus-12r-transparent-case.jpg",
+    "description": "Clear TPU case for OnePlus 12R to showcase the phone design while protecting it.",
+    "originalid": 42,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 235,
+    "name": "OnePlus 12R Tempered Glass",
+    "category": "screen_guard",
+    "brand": "OnePlus",
+    "model": "12R",
+    "attributes": {
+      "compatible_model": "12R",
+      "compatible_brand": "OnePlus",
+      "type": "tempered_glass"
+    },
+    "tags": ["screen_protector", "oneplus", "12R"],
+    "image_url": "https://example.com/images/oneplus-12r-tempered-glass.jpg",
+    "description": "Tempered glass screen protector made for OnePlus 12R.",
+    "originalid": 43,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 236,
+    "name": "OnePlus 80W SUPERVOOC Charger",
+    "category": "charger",
+    "brand": "OnePlus",
+    "model": null,
+    "attributes": {
+      "port_type": "usb_c",
+      "wattage": "80W",
+      "compatible_brand": "OnePlus"
+    },
+    "tags": ["charger", "oneplus", "supervooc", "80w"],
+    "image_url": "https://example.com/images/oneplus-80w-supervooc-charger.jpg",
+    "description": "80W SUPERVOOC fast charger for OnePlus phones including OnePlus 12R.",
+    "originalid": 44,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 237,
+    "name": "OnePlus Car Charger 50W",
+    "category": "car_charger",
+    "brand": "OnePlus",
+    "model": null,
+    "attributes": {
+      "port_type": "usb_c",
+      "wattage": "50W",
+      "compatible_brand": "OnePlus"
+    },
+    "tags": ["car_charger", "oneplus", "fast_charge"],
+    "image_url": "https://example.com/images/oneplus-50w-car-charger.jpg",
+    "description": "OnePlus car charger with 50W output for fast charging on the go.",
+    "originalid": 45,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 238,
+    "name": "OnePlus Buds 3",
+    "category": "earbuds",
+    "brand": "OnePlus",
+    "model": "Buds 3",
+    "attributes": {
+      "wireless": true,
+      "noise_cancelling": true,
+      "compatible_brand": "OnePlus"
+    },
+    "tags": ["earbuds", "wireless", "oneplus"],
+    "image_url": "https://example.com/images/oneplus-buds-3.jpg",
+    "description": "OnePlus Buds 3 true wireless earbuds with active noise cancellation.",
+    "originalid": 46,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 239,
+    "name": "Xiaomi Redmi Note 13 Pro Case",
+    "category": "phone_case",
+    "brand": "Xiaomi",
+    "model": "Redmi Note 13 Pro",
+    "attributes": {
+      "compatible_model": "Redmi Note 13 Pro",
+      "compatible_brand": "Xiaomi",
+      "material": "TPU"
+    },
+    "tags": ["case", "xiaomi", "redmi_note_13_pro"],
+    "image_url": "https://example.com/images/xiaomi-redmi-note-13-pro-case.jpg",
+    "description": "Flexible TPU case for Xiaomi Redmi Note 13 Pro.",
+    "originalid": 47,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 240,
+    "name": "Xiaomi Redmi Note 13 Pro Tempered Glass",
+    "category": "screen_guard",
+    "brand": "Xiaomi",
+    "model": "Redmi Note 13 Pro",
+    "attributes": {
+      "compatible_model": "Redmi Note 13 Pro",
+      "compatible_brand": "Xiaomi",
+      "type": "tempered_glass"
+    },
+    "tags": ["screen_protector", "xiaomi", "redmi_note_13_pro"],
+    "image_url": "https://example.com/images/xiaomi-redmi-note-13-pro-tempered-glass.jpg",
+    "description": "Tempered glass screen guard for Xiaomi Redmi Note 13 Pro.",
+    "originalid": 48,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 241,
+    "name": "Moto G Power Protective Case",
+    "category": "phone_case",
+    "brand": "Motorola",
+    "model": "Moto G Power",
+    "attributes": {
+      "compatible_model": "Moto G Power",
+      "compatible_brand": "Motorola",
+      "material": "TPU"
+    },
+    "tags": ["case", "moto_g_power", "motorola"],
+    "image_url": "https://example.com/images/moto-g-power-protective-case.jpg",
+    "description": "Protective TPU case for Motorola Moto G Power with raised edges.",
+    "originalid": 49,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 306,
+    "name": "Digital Blood Pressure Monitor",
+    "category": "medical_equipment",
+    "brand": "Omron",
+    "model": "HEM-7120",
+    "attributes": {
+      "measurement_type": "automatic",
+      "cuff_size": "22-32 cm",
+      "power": "batteries"
+    },
+    "tags": ["medical", "bp_monitor", "home_health", "omron"],
+    "image_url": "https://example.com/images/omron-hem-7120-bp-monitor.jpg",
+    "description": "Automatic digital blood pressure monitor with one-touch operation and large LCD display for home use.",
+    "originalid": 50,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 307,
+    "name": "Finger Pulse Oximeter",
+    "category": "medical_equipment",
+    "brand": "DrTrust",
+    "model": "PO-300",
+    "attributes": {
+      "measurements": ["SpO2", "pulse_rate"],
+      "display": "OLED",
+      "power": "2x AAA"
+    },
+    "tags": ["medical", "pulse_oximeter", "spo2", "home_health"],
+    "image_url": "https://example.com/images/drtrust-finger-pulse-oximeter.jpg",
+    "description": "Compact finger pulse oximeter with OLED display showing SpO2 and pulse rate — ideal for quick checks.",
+    "originalid": 51,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 308,
+    "name": "Glucometer Kit",
+    "category": "medical_equipment",
+    "brand": "Accu-Chek",
+    "model": "Guide",
+    "attributes": {
+      "includes": ["glucometer", "10 test strips", "lancets"],
+      "memory": "500 readings",
+      "connectivity": "none"
+    },
+    "tags": ["medical", "glucometer", "diabetes", "test_strips"],
+    "image_url": "https://example.com/images/accu-chek-guide-glucometer-kit.jpg",
+    "description": "Complete glucometer kit with test strips and lancing device; stores up to 500 readings for trend review.",
+    "originalid": 52,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 309,
+    "name": "Nebulizer Compressor Machine",
+    "category": "medical_equipment",
+    "brand": "Philips",
+    "model": "InnoSpire",
+    "attributes": {
+      "type": "compressor_nebulizer",
+      "noise_level": "low",
+      "power": "AC"
+    },
+    "tags": ["medical", "nebulizer", "respiratory", "philips"],
+    "image_url": "https://example.com/images/philips-innospire-nebulizer.jpg",
+    "description": "Compact compressor nebulizer for respiratory therapy with mask and mouthpiece included.",
+    "originalid": 53,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 310,
+    "name": "Digital Infrared Thermometer",
+    "category": "medical_equipment",
+    "brand": "Braun",
+    "model": "ThermoScan 7",
+    "attributes": {
+      "measurement_site": "forehead",
+      "response_time": "1s",
+      "memory": "9 readings"
+    },
+    "tags": ["medical", "thermometer", "infrared", "fever"],
+    "image_url": "https://example.com/images/braun-thermoscan-7-thermometer.jpg",
+    "description": "Non-contact infrared forehead thermometer for fast and hygienic temperature readings.",
+    "originalid": 54,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 311,
+    "name": "First Aid Kit - 150 Pieces",
+    "category": "medical_supplies",
+    "brand": "Lifeline",
+    "model": "LK-150",
+    "attributes": {
+      "pieces": 150,
+      "case_material": "nylon",
+      "suitable_for": ["home", "car", "office"]
+    },
+    "tags": ["first_aid", "medical_supplies", "emergency_kit"],
+    "image_url": "https://example.com/images/lifeline-150-piece-first-aid-kit.jpg",
+    "description": "Comprehensive 150-piece first aid kit with bandages, antiseptics, scissors, and emergency supplies.",
+    "originalid": 55,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 312,
+    "name": "Voltage Stabilizer - Refrigerator",
+    "category": "electrical_device",
+    "brand": "V-Guard",
+    "model": "VG-RF100",
+    "attributes": {
+      "capacity": "1000VA",
+      "input_voltage_range": "140-260V",
+      "type": "refrigerator_stabilizer"
+    },
+    "tags": ["electrical", "stabilizer", "vguard", "home_appliance"],
+    "image_url": "https://example.com/images/vguard-refrigerator-stabilizer-1000va.jpg",
+    "description": "Voltage stabilizer designed to protect refrigerators from voltage fluctuations with auto-restart feature.",
+    "originalid": 56,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 313,
+    "name": "Home Inverter (12V, 800W)",
+    "category": "electrical_device",
+    "brand": "Luminous",
+    "model": "EcoVolt 800",
+    "attributes": {
+      "output_power": "800W",
+      "input_voltage": "12V",
+      "battery_type": "lead_acid"
+    },
+    "tags": ["inverter", "power_backup", "luminous"],
+    "image_url": "https://example.com/images/luminous-ecovolt-800-inverter.jpg",
+    "description": "800W home inverter for backup power with battery charging and overload protection.",
+    "originalid": 57,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 314,
+    "name": "Surge Protector Power Strip - 6 Sockets",
+    "category": "electrical_accessory",
+    "brand": "Belkin",
+    "model": "BPS-6U",
+    "attributes": {
+      "sockets": 6,
+      "usb_ports": 2,
+      "surge_protection_rating": "2000J"
+    },
+    "tags": ["power_strip", "surge_protector", "belkin", "accessory"],
+    "image_url": "https://example.com/images/belkin-6-socket-surge-protector.jpg",
+    "description": "6-socket surge protector with 2 USB ports and 2000J surge absorption to protect electronics.",
+    "originalid": 58,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 315,
+    "name": "Portable Oxygen Concentrator",
+    "category": "medical_equipment",
+    "brand": "Drive DeVilbiss",
+    "model": "iGo2",
+    "attributes": {
+      "flow_rate": "0.5-2L/min",
+      "power": ["AC", "DC", "battery"],
+      "weight": "5.2 kg"
+    },
+    "tags": ["medical", "oxygen_concentrator", "portable"],
+    "image_url": "https://example.com/images/drive-devilbiss-igo2-oxygen-concentrator.jpg",
+    "description": "Lightweight portable oxygen concentrator providing continuous oxygen flow with battery operation.",
+    "originalid": 59,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 316,
+    "name": "Electric Kettle - 1.7L",
+    "category": "home_appliance",
+    "brand": "Prestige",
+    "model": "PKOSS 1.7L",
+    "attributes": {
+      "capacity": "1.7L",
+      "power": "1500W",
+      "material": "stainless_steel"
+    },
+    "tags": ["kitchen", "electric_kettle", "prestige"],
+    "image_url": "https://example.com/images/prestige-1-7l-electric-kettle.jpg",
+    "description": "Stainless steel electric kettle with auto shut-off and boil-dry protection for safe everyday use.",
+    "originalid": 60,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 317,
+    "name": "Induction Cooktop - 2000W",
+    "category": "home_appliance",
+    "brand": "Philips",
+    "model": "HD4928",
+    "attributes": {
+      "power": "2000W",
+      "controls": "touch",
+      "safety": ["auto_shutoff", "child_lock"]
+    },
+    "tags": ["kitchen", "induction", "philips"],
+    "image_url": "https://example.com/images/philips-2000w-induction-cooktop.jpg",
+    "description": "2000W induction cooktop with precise temperature control and safety features for modern kitchens.",
+    "originalid": 61,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 318,
+    "name": "Ceiling Fan - 1200mm Sweep",
+    "category": "electrical_device",
+    "brand": "Havells",
+    "model": "Stealth",
+    "attributes": {
+      "sweep_size": "1200mm",
+      "power": "60W",
+      "blades": 3
+    },
+    "tags": ["fan", "ceiling_fan", "havells"],
+    "image_url": "https://example.com/images/havells-stealth-ceiling-fan-1200mm.jpg",
+    "description": "Silent and efficient 1200mm ceiling fan with aerodynamic blades for powerful airflow.",
+    "originalid": 62,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 319,
+    "name": "LED Emergency Light with Inverter",
+    "category": "electrical_device",
+    "brand": "Syska",
+    "model": "SLE-2152",
+    "attributes": {
+      "battery_backup": "6 hours",
+      "light_type": "LED",
+      "installation": "wall_mount"
+    },
+    "tags": ["emergency_light", "syska", "power_backup"],
+    "image_url": "https://example.com/images/syska-led-emergency-light.jpg",
+    "description": "Wall-mount LED emergency light with built-in inverter supplying hours of illumination during power cuts.",
+    "originalid": 63,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 320,
+    "name": "Rechargeable Exam Light",
+    "category": "medical_accessory",
+    "brand": "Generic",
+    "model": "EXL-100",
+    "attributes": {
+      "light_type": "LED",
+      "battery": "rechargeable",
+      "usage": ["medical", "dental", "lab"]
+    },
+    "tags": ["medical_accessory", "exam_light", "rechargeable"],
+    "image_url": "https://example.com/images/rechargeable-exam-light.jpg",
+    "description": "Portable rechargeable LED exam light suitable for clinical exams and laboratory work.",
+    "originalid": 64,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 321,
+    "name": "Handheld ECG Monitor",
+    "category": "medical_equipment",
+    "brand": "Kardia",
+    "model": "Mobile ECG",
+    "attributes": {
+      "lead": "single-lead",
+      "connectivity": "bluetooth",
+      "power": "rechargeable"
+    },
+    "tags": ["ecg", "medical", "kardia", "cardiac"],
+    "image_url": "https://example.com/images/kardia-handheld-ecg.jpg",
+    "description": "Portable single-lead ECG monitor with Bluetooth connectivity to record and share cardiac readings.",
+    "originalid": 65,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 322,
+    "name": "Surgical Face Masks - Box of 50",
+    "category": "medical_supplies",
+    "brand": "HygienePro",
+    "model": "SFM-50",
+    "attributes": {
+      "piece_count": 50,
+      "type": "surgical",
+      "material": "3-ply_nonwoven",
+      "compatible_with_medical_model": "InnoSpire",
+      "compatible_brand": "Philips"
+    },
+    "tags": ["masks", "ppe", "medical_supplies"],
+    "image_url": "https://example.com/images/surgical-face-masks-50-box.jpg",
+    "description": "Box of 50 disposable 3-ply surgical masks suitable for clinic and everyday protection.",
+    "originalid": 66,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 323,
+    "name": "CPAP Machine (Auto-Adjusting)",
+    "category": "medical_equipment",
+    "brand": "ResMed",
+    "model": "AirSense 10",
+    "attributes": {
+      "type": "auto_cpAP",
+      "humidity_control": true,
+      "power": ["AC", "optional_battery"]
+    },
+    "tags": ["cpap", "sleep_apnea", "resmed"],
+    "image_url": "https://example.com/images/resmed-airsense-10-cpap.jpg",
+    "description": "Auto-adjusting CPAP machine with humidifier for comfortable long-term sleep apnea therapy.",
+    "originalid": 67,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 324,
+    "name": "Electric Drill - Cordless (18V)",
+    "category": "power_tool",
+    "brand": "Bosch",
+    "model": "GSR 18V",
+    "attributes": {
+      "voltage": "18V",
+      "battery_type": "Li-ion",
+      "functions": ["drill", "driver"]
+    },
+    "tags": ["power_tool", "drill", "bosch"],
+    "image_url": "https://example.com/images/bosch-18v-cordless-drill.jpg",
+    "description": "Versatile 18V cordless drill/driver with compact design and lithium-ion battery for DIY and professional jobs.",
+    "originalid": 68,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 325,
+    "name": "Portable UPS - 600VA",
+    "category": "electrical_device",
+    "brand": "APC",
+    "model": "BE600",
+    "attributes": {
+      "capacity": "600VA",
+      "output_sockets": 4,
+      "protection": ["surge", "battery_backup"]
+    },
+    "tags": ["ups", "apc", "power_backup"],
+    "image_url": "https://example.com/images/apc-be600-ups-600va.jpg",
+    "description": "Compact 600VA UPS with surge protection and battery backup for home routers, modems, and PCs.",
+    "originalid": 69,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 326,
+    "name": "Ear Thermometer Probe Covers - Pack of 100",
+    "category": "medical_accessory",
+    "brand": "Generic",
+    "model": "ETPC-100",
+    "attributes": {
+      "quantity": 100,
+      "compatible_with": "ear_thermometers",
+      "material": "disposable"
+    },
+    "tags": ["medical_accessory", "thermometer_covers", "disposable"],
+    "image_url": "https://example.com/images/ear-thermometer-probe-covers-100.jpg",
+    "description": "Pack of 100 disposable probe covers for ear thermometers to ensure hygienic temperature readings.",
+    "originalid": 70,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 327,
+    "name": "Rechargeable LED Worklight - 2000lm",
+    "category": "tool_accessory",
+    "brand": "Milwaukee",
+    "model": "ML-2000",
+    "attributes": {
+      "lumens": 2000,
+      "battery": "rechargeable",
+      "modes": ["high", "medium", "low", "strobe"]
+    },
+    "tags": ["worklight", "led", "milwaukee"],
+    "image_url": "https://example.com/images/milwaukee-rechargeable-led-worklight.jpg",
+    "description": "High-output rechargeable LED worklight with multiple brightness modes for jobsite and home use.",
+    "originalid": 71,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 328,
+    "name": "AA Alkaline Batteries - Pack of 24",
+    "category": "accessory",
+    "brand": "Duracell",
+    "model": "AA24",
+    "attributes": {
+      "cell_type": "AA",
+      "chemistry": "alkaline",
+      "count": 24
+    },
+    "tags": ["batteries", "accessory", "duracell"],
+    "image_url": "https://example.com/images/duracell-aa-24-pack.jpg",
+    "description": "Pack of 24 AA alkaline batteries suitable for remotes, toys, and household electronics.",
+    "originalid": 72,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 329,
+    "name": "Smart Voltage Monitor Plug",
+    "category": "electrical_accessory",
+    "brand": "TP-Link",
+    "model": "HS110",
+    "attributes": {
+      "smart_plug": true,
+      "energy_monitoring": true,
+      "connectivity": "Wi-Fi"
+    },
+    "tags": ["smart_plug", "energy_monitor", "tplink"],
+    "image_url": "https://example.com/images/tplink-hs110-smart-plug.jpg",
+    "description": "Wi-Fi smart plug with energy monitoring and remote control via mobile app for home automation.",
+    "originalid": 73,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 330,
+    "name": "Medical Grade Disposable Gloves - Box of 100",
+    "category": "medical_supplies",
+    "brand": "SafeHands",
+    "model": "Nitrile-100",
+    "attributes": {
+      "material": "nitrile",
+      "size": "medium",
+      "quantity": 100,
+      "sterile": false
+    },
+    "tags": ["gloves", "medical_supplies", "ppe", "nitrile"],
+    "image_url": "https://example.com/images/nitrile-disposable-gloves-100-box.jpg",
+    "description": "Box of 100 medical-grade nitrile disposable gloves — powder-free and suitable for clinical and lab use.",
+    "originalid": 74,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 242,
+    "name": "Moto G Power Tempered Glass",
+    "category": "screen_guard",
+    "brand": "Generic",
+    "model": "Moto G Power",
+    "attributes": {
+      "compatible_model": "Moto G Power",
+      "compatible_brand": "Motorola",
+      "type": "tempered_glass"
+    },
+    "tags": ["screen_protector", "moto_g_power", "motorola"],
+    "image_url": "https://example.com/images/moto-g-power-tempered-glass.jpg",
+    "description": "Tempered glass screen protector for Motorola Moto G Power.",
+    "originalid": 75,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 243,
+    "name": "Motorola 20W USB-C Charger",
+    "category": "charger",
+    "brand": "Motorola",
+    "model": null,
+    "attributes": {
+      "port_type": "usb_c",
+      "wattage": "20W",
+      "compatible_brand": "Motorola"
+    },
+    "tags": ["charger", "motorola", "usb_c"],
+    "image_url": "https://example.com/images/motorola-20w-usbc-charger.jpg",
+    "description": "20W USB-C charger for Motorola smartphones including Moto G Power.",
+    "originalid": 76,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 244,
+    "name": "10000mAh Universal Power Bank",
+    "category": "power_bank",
+    "brand": "Generic",
+    "model": null,
+    "attributes": {
+      "capacity": "10000mAh",
+      "ports": ["usb_a", "usb_c"],
+      "compatible_brand": "Universal"
+    },
+    "tags": ["power_bank", "portable_charger", "universal"],
+    "image_url": "https://example.com/images/10000mah-universal-power-bank-black.jpg",
+    "description": "Compact 10000mAh power bank with USB-A and USB-C ports compatible with most smartphones.",
+    "originalid": 77,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 245,
+    "name": "3-in-1 Charging Cable (Lightning/USB-C/Micro-USB)",
+    "category": "cable",
+    "brand": "Generic",
+    "model": null,
+    "attributes": {
+      "connectors": ["lightning", "usb_c", "micro_usb"],
+      "length": "1.2m",
+      "compatible_brand": "Universal"
+    },
+    "tags": ["cable", "multi_connector", "universal"],
+    "image_url": "https://example.com/images/3-in-1-charging-cable.jpg",
+    "description": "Multi-connector 3-in-1 charging cable with Lightning, USB-C, and Micro-USB tips.",
+    "originalid": 78,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 301,
+    "name": "Random Bluetooth Speaker",
+    "category": "speaker",
+    "brand": "Generic",
+    "model": null,
+    "attributes": {
+      "wireless": true,
+      "bluetooth_version": "5.0",
+      "required_input": "5V"
+    },
+    "tags": ["speaker", "bluetooth"],
+    "image_url": "https://example.com/images/random-bluetooth-speaker.jpg",
+    "description": "Portable Bluetooth speaker with wireless connectivity and built-in microphone.",
+    "originalid": 79,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 302,
+    "name": "Wireless Earbuds with Charging Case",
+    "category": "earbuds",
+    "brand": "Generic",
+    "model": null,
+    "attributes": {
+      "wireless": true,
+      "battery_life": "20h",
+      "compatible_brand": "Universal",
+      "compatible_with_speaker": true
+    },
+    "tags": ["earbuds", "wireless", "universal"],
+    "image_url": "https://example.com/images/generic-wireless-earbuds.jpg",
+    "description": "True wireless earbuds with charging case and up to 20 hours total playtime.",
+    "originalid": 80,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 303,
+    "name": "Magnetic Car Phone Holder",
+    "category": "car_mount",
+    "brand": "Generic",
+    "model": null,
+    "attributes": {
+      "mount_type": "dashboard",
+      "compatible_brand": "Universal"
+    },
+    "tags": ["car_mount", "universal", "magnetic"],
+    "image_url": "https://example.com/images/magnetic-car-phone-holder.jpg",
+    "description": "Universal magnetic car phone holder for dashboard mounting.",
+    "originalid": 81,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 304,
+    "name": "USB-C Wall Charger Dual Port",
+    "category": "charger",
+    "brand": "Generic",
+    "model": null,
+    "attributes": {
+      "ports": ["usb_c", "usb_a"],
+      "wattage": "30W",
+      "compatible_brand": "Universal"
+    },
+    "tags": ["charger", "wall_charger", "dual_port"],
+    "image_url": "https://example.com/images/dual-port-wall-charger-30w.jpg",
+    "description": "30W dual-port wall charger with USB-C and USB-A outputs for fast charging multiple devices.",
+    "originalid": 82,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 305,
+    "name": "Silicone Watch Strap 22mm",
+    "category": "watch_strap",
+    "brand": "Generic",
+    "model": null,
+    "attributes": {
+      "width": "22mm",
+      "material": "silicone",
+      "compatible_brand": "Universal"
+    },
+    "tags": ["watch_strap", "silicone", "universal"],
+    "image_url": "https://example.com/images/silicone-watch-strap-22mm-black.jpg",
+    "description": "Universal 22mm silicone watch strap compatible with many Android smartwatches.",
+    "originalid": 83,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 333,
+    "name": "Nebulizer Replacement Mask (Adult) for Philips InnoSpire",
+    "category": "medical_supplies",
+    "brand": "Philips",
+    "model": null,
+    "attributes": {
+      "compatible_with_medical_model": "InnoSpire",
+      "compatible_brand": "Philips",
+      "type": "nebulizer_mask",
+      "size": "adult"
+    },
+    "tags": ["mask", "nebulizer", "philips", "medical_supplies"],
+    "image_url": "https://example.com/images/philips-innospire-mask-adult.jpg",
+    "description": "Adult replacement nebulizer mask compatible with Philips InnoSpire compressor nebulizers.",
+    "originalid": 84,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 334,
+    "name": "Nebulizer Replacement Tubing for Philips InnoSpire",
+    "category": "medical_accessory",
+    "brand": "Philips",
+    "model": null,
+    "attributes": {
+      "compatible_with_medical_model": "InnoSpire",
+      "compatible_brand": "Philips",
+      "type": "tubing",
+      "length": "1.2m"
+    },
+    "tags": ["tubing", "nebulizer", "philips", "medical_accessory"],
+    "image_url": "https://example.com/images/philips-innospire-tubing.jpg",
+    "description": "Replacement tubing for Philips InnoSpire nebulizer compressor machines.",
+    "originalid": 85,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 335,
+    "name": "Nebulizer Filter Kit for Philips InnoSpire",
+    "category": "medical_supplies",
+    "brand": "Philips",
+    "model": null,
+    "attributes": {
+      "compatible_with_medical_model": "InnoSpire",
+      "compatible_brand": "Philips",
+      "type": "filter_kit",
+      "replacement_interval": "6 months"
+    },
+    "tags": ["filter", "nebulizer", "philips", "medical_supplies"],
+    "image_url": "https://example.com/images/philips-innospire-filter-kit.jpg",
+    "description": "Replacement filter kit for Philips InnoSpire nebulizer compressors.",
+    "originalid": 86,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  },
+  {
+    "id": 336,
+    "name": "Nebulizer Mouthpiece for Philips InnoSpire",
+    "category": "medical_accessory",
+    "brand": "Philips",
+    "model": null,
+    "attributes": {
+      "compatible_with_medical_model": "InnoSpire",
+      "compatible_brand": "Philips",
+      "type": "mouthpiece"
+    },
+    "tags": ["mouthpiece", "nebulizer", "philips", "medical_accessory"],
+    "image_url": "https://example.com/images/philips-innospire-mouthpiece.jpg",
+    "description": "Replacement mouthpiece for use with Philips InnoSpire nebulizer compressors.",
+    "originalid": 87,
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "discount": 0
+  }
+]
